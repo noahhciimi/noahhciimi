@@ -1,4 +1,4 @@
-## Hi there 👋
+<img width="500" height="281" alt="56dfb21a66fe2ba18a423c97ed10404b" src="https://github.com/user-attachments/assets/da7bd873-8b5b-4818-9aae-20d07ba322c6" />
 
 <!--
 **noahhciimi/noahhciimi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
